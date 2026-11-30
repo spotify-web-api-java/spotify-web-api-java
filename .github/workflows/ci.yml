@@ -18,7 +18,7 @@ on:
 jobs:
   ci-optimization:
     name: CI optimization
-    uses: dargmuesli/github-actions/.github/workflows/ci-optimization.yml@ab8e226263168a9aab8c98d6db89ce707f77497e # 5.11.0
+    uses: dargmuesli/github-actions/.github/workflows/ci-optimization.yml@c920df0241a07d2cbfa1c1b5b1f0bc51c88c7864 # 5.11.1
     permissions:
       pull-requests: read
   build:
